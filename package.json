@@ -23,7 +23,7 @@
     "bootstrap": "pnpm install && pnpm -w -s build"
   },
   "devDependencies": {
-    "turbo": "^1.10.11",
+    "turbo": "^2.9.16",
     "typescript": "^5.0.0"
   }
 }
